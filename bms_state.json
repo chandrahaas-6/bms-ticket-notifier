@@ -1,8 +1,80 @@
 {
   "shows": {
+    "PRHN|259257|20261218|GOLD": {
+      "venue": "Prasads Multiplex: Hyderabad",
+      "time": "11:05 AM",
+      "date": "20261218",
+      "cat": "GOLD",
+      "price": "295.00",
+      "status": "1"
+    },
+    "PRHN|259260|20261218|GOLD": {
+      "venue": "Prasads Multiplex: Hyderabad",
+      "time": "05:20 PM",
+      "date": "20261218",
+      "cat": "GOLD",
+      "price": "295.00",
+      "status": "1"
+    },
+    "PRHN|259261|20261218|GOLD": {
+      "venue": "Prasads Multiplex: Hyderabad",
+      "time": "11:35 PM",
+      "date": "20261218",
+      "cat": "GOLD",
+      "price": "295.00",
+      "status": "1"
+    },
+    "ALUC|8004|20261218|PLATINUM": {
+      "venue": "ALLU Cinemas: Kokapet",
+      "time": "04:45 PM",
+      "date": "20261218",
+      "cat": "PLATINUM",
+      "price": "350.00",
+      "status": "0"
+    },
+    "ALUC|8004|20261218|GOLD": {
+      "venue": "ALLU Cinemas: Kokapet",
+      "time": "04:45 PM",
+      "date": "20261218",
+      "cat": "GOLD",
+      "price": "295.00",
+      "status": "2"
+    },
+    "ALUC|8005|20261218|PLATINUM": {
+      "venue": "ALLU Cinemas: Kokapet",
+      "time": "08:05 PM",
+      "date": "20261218",
+      "cat": "PLATINUM",
+      "price": "350.00",
+      "status": "0"
+    },
+    "ALUC|8005|20261218|GOLD": {
+      "venue": "ALLU Cinemas: Kokapet",
+      "time": "08:05 PM",
+      "date": "20261218",
+      "cat": "GOLD",
+      "price": "295.00",
+      "status": "1"
+    },
     "PRHN|259425|20261219|GOLD": {
       "venue": "Prasads Multiplex: Hyderabad",
       "time": "11:05 AM",
+      "date": "20261219",
+      "cat": "GOLD",
+      "price": "295.00",
+      "status": "1"
+    },
+    "PRHN|259427|20261219|GOLD": {
+      "venue": "Prasads Multiplex: Hyderabad",
+      "time": "05:20 PM",
+      "date": "20261219",
+      "cat": "GOLD",
+      "price": "295.00",
+      "status": "1"
+    },
+    "PRHN|259429|20261219|GOLD": {
+      "venue": "Prasads Multiplex: Hyderabad",
+      "time": "11:35 PM",
       "date": "20261219",
       "cat": "GOLD",
       "price": "295.00",
@@ -42,7 +114,6 @@
     }
   },
   "dates": {
-    "20261217": "AVAILABLE",
     "20261218": "AVAILABLE",
     "20261219": "BOOKABLE",
     "20261220": "AVAILABLE",
